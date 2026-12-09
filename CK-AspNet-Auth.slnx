@@ -5,8 +5,4 @@
     <File Path="Directory.Build.props" />
     <File Path="NuGet.config" />
   </Folder>
-  <Folder Name="/Tests/">
-  </Folder>
-  <Project Path="CK.AspNet.Auth/CK.AspNet.Auth.csproj" />
-  <Project Path="CK.Testing.AspNetServer.Auth/CK.Testing.AspNetServer.Auth.csproj" />
 </Solution>
